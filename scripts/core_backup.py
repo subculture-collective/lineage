@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Dozor's fixed Lineage core SSH entrypoint and pre-deploy backup gate.
 
-Install beside receiver.py and profile.json in /srv/deploy/lineage-core.
+Install beside receiver.py and profile.json in /srv/apps/lineage-core/deploy.
 SSH allows prepare-backup REVISION plus the unchanged receiver commands.
 The receiver invokes this script with --check under its deployment lock.
 """
@@ -17,7 +17,7 @@ import subprocess
 import sys
 import time
 
-ROOT = Path('/srv/deploy/lineage-core')
+ROOT = Path('/srv/apps/lineage-core/deploy')
 BACKUPS = Path('/srv/recovery/backups/lineage-core')
 DATABASE = 'arkhiv_core_preview'
 CONTAINER = 'arkhiv-live-music-metadata-dev'
