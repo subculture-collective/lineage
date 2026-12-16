@@ -1248,6 +1248,32 @@ export default function App() {
             </nav>
           )}
         </section>}
+        <section className="site-notice" aria-labelledby="notice-title">
+          <h2 id="notice-title">Rights and removals</h2>
+          <p>
+            Lineage is independent and noncommercial. It has no ads and sells
+            nothing, and it isn’t run or endorsed by the artists, the tapers or
+            the Internet Archive. Copyright stays with the performers, writers
+            and publishers. Artists set their own rules for trading live
+            recordings, and those rules apply to what you hear here.
+          </p>
+          <p>
+            For a correction or removal, use the{" "}
+            <a href="https://subcult.tv/contact">SUBCULT contact page</a> and
+            include the recording link and the details of your request.
+          </p>
+          <details open>
+            <summary>
+              The Grateful Dead’s statement to sites that share their music
+            </summary>
+            <blockquote cite="https://archive.org/details/GratefulDead">
+              <p>No commercial gain may be sought by websites offering digital files of our music, whether through advertising, exploiting databases compiled from their traffic, or any other means.</p>
+              <p>All participants in such digital exchange acknowledge and respect the copyrights of the performers, writers and publishers of the music.</p>
+              <p>This notice should be clearly posted on all sites engaged in this activity.</p>
+              <p>We reserve the ability to withdraw our sanction of non-commercial digital music should circumstances arise that compromise our ability to protect and steward the integrity of our work.</p>
+            </blockquote>
+          </details>
+        </section>
         <footer>
           <div>
             <p>

@@ -66,3 +66,6 @@ Use docs/automatic-frontend-deployment.md for its scoped Dozor profile and rollb
 Shared-engine deployments use a separate receiver key and a validated long-running
 backup before migration. See docs/core-deployment.md. Metadata workers, media
 review and acquisition remain separate operator workflows.
+
+Keep the Grateful Dead's statement and the removal contact visible. Link to subcult.tv,
+never to Patreon or the support page: the statement rules out commercial gain.
