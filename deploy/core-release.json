@@ -26,9 +26,9 @@
   "schema_strategy": "checksum-locked-additive-migrations",
   "compatibility_window": "current and previous reviewed release",
   "rollout": "reviewed-per-consumer",
-  "version": "0.4.13",
-  "engine_digest": "git.subcult.tv/subculture-collective/archive-core@sha256:f081a32ad234c2bd6cf3ddaf49ac7d5e4427af5bc5fb7322d8afdee321fece4a",
-  "source_revision": "1580e6e2d2815a89d00e88145e9289dee11359c3",
+  "version": "0.4.14",
+  "engine_digest": "git.subcult.tv/subculture-collective/archive-core@sha256:f511174f719b9381a0a248518b541e850e392b3b23e01b0789e28bb88d19f887",
+  "source_revision": "eb33430d2621f3cf23a418bb13919405f4e7ea31",
   "optional_migrations": {
     "community/0001_personal_chat.sql": "718cc0d07c225d3743c2890bded533bf82fb4866a23b94932faf88c56a619c32",
     "community/0002_media_rooms.sql": "1816b036ed8fdd9fa2c6e5a608b836eabfaea9677e57e33df351e7ab708f7990"
