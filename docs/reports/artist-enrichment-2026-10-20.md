@@ -50,7 +50,7 @@ Bundles were built with Arkhiv's `scripts/enrich_source_artist.py` and imported
 with `import-source-artist` from the deployed engine image. Each binding's
 review note records its evidence path. Raw provider responses are retained in
 the engine's snapshot table. Bundles, receipts and a pre-import dump of the
-three artist tables stay in private operator state on Dozor. Recording metadata,
+three artist tables stay in private operator state on the production server. Recording metadata,
 corrections, exclusions and playback reviews were not changed; visible and
 excluded counts matched before and after.
 

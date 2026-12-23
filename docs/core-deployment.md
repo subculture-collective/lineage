@@ -1,8 +1,8 @@
-# Core deployment on Dozor
+# Core deployment on the production server
 
 Lineage's engine uses Compose project `lineage-core`, service `core`, at
 `/srv/apps/lineage-core/compose.yml`. Its private audience, host network,
-loopback API on port 28347 and existing database are retained. Almaz's public
+loopback API on port 28347 and existing database are retained. The edge server's public
 read-only allowlist remains the boundary for write and operator routes.
 
 The host receiver checks the existing Gitea mirror

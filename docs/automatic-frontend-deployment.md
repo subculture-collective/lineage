@@ -3,7 +3,7 @@
 The GitHub Actions `PR CI` workflow runs the full consumer verification and
 Compose build on pull requests. On main pushes and manual main dispatch, the
 `Deploy` workflow (`.github/workflows/deploy.yml`) joins the tailnet, builds and
-validates the frontend image and deploys that exact image to the existing Dozor
+validates the frontend image and deploys that exact image to the existing production server
 `lineage-web` container, Compose service `web`. The receiver deploys only the
 revision that is current on the Gitea copy of main, so the job waits for the
 GitHub-to-Gitea copy. The Gitea `template-check` workflow only verifies. The backend stays on its reviewed
@@ -11,7 +11,7 @@ immutable Arkhiv core pin; metadata workers, PostgreSQL and media volumes keep
 their independent release and preservation procedures.
 
 The host profile retains Lineage's existing host networking and read-only nginx
-configuration: the existing LAN listener on `10.0.0.57:3041` and loopback API
+configuration: the existing LAN listener on port 3041 and loopback API
 upstream at `127.0.0.1:28347`.
 The image's development nginx proxy uses Docker DNS. CI runs its nginx syntax
 check with networking disabled; deployment retains the production config bind.

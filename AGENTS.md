@@ -62,7 +62,7 @@ date/artist views must honor source-catalog exclusions.
 
 The GitHub Actions `Deploy` workflow deploys the frontend from main; pull requests
 are verified by `PR CI`. The Gitea `template-check` workflow only verifies.
-Use docs/automatic-frontend-deployment.md for its scoped Dozor profile and rollback.
+Use docs/automatic-frontend-deployment.md for its scoped production-server profile and rollback.
 Shared-engine deployments use a separate receiver key and a validated long-running
 backup before migration. See docs/core-deployment.md. Metadata workers, media
 review and acquisition remain separate operator workflows.

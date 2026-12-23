@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Dozor's fixed Lineage core SSH entrypoint and pre-deploy backup gate.
+"""The production server's fixed Lineage core SSH entrypoint and pre-deploy backup gate.
 
 Install beside receiver.py and profile.json in /srv/apps/lineage-core/deploy.
 SSH allows prepare-backup REVISION plus the unchanged receiver commands.
