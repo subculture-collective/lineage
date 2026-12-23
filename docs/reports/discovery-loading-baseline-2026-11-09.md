@@ -5,7 +5,7 @@ This is a read-only baseline and implementation budget, not a performance fix.
 
 ## Build, data and conditions
 
-Measured from Kvant in the T3 Chromium preview, 1280 × 800 CSS pixels, light
+Measured from the development host in the T3 Chromium preview, 1280 × 800 CSS pixels, light
 appearance, no artificial network/CPU throttle. The browser reported `4g`,
 10 Mbit/s downlink and 0 ms estimated RTT; those are browser hints, not a measured
 WAN link. Browser storage and caches were not purged. “Initial” below means the

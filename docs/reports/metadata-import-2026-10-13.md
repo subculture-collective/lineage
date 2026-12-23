@@ -1,7 +1,7 @@
 # Full etree metadata import, October 13, 2026
 
 The owner authorized full metadata ingestion and source playback coverage. A
-resumable import is running on Dozor against the retained private
+resumable import is running on the production server against the retained private
 `arkhiv_core_preview` database in `arkhiv-live-music-metadata-dev`. Its Docker
 volume persists separately from source checkouts; no database was reset.
 

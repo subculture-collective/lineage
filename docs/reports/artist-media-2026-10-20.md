@@ -89,5 +89,5 @@ a press biography.
   many short paragraphs.
 
 Bundles, the per-artist plan with its evidence notes, receipts and two
-`pg_dump` backups of the artist tables are in private operator state on Dozor.
+`pg_dump` backups of the artist tables are in private operator state on the production server.
 One backup was taken before the migration, the other before the import.
