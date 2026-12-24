@@ -68,4 +68,5 @@ backup before migration. See docs/core-deployment.md. Metadata workers, media
 review and acquisition remain separate operator workflows.
 
 Keep the Grateful Dead's statement and the removal contact visible. Link to subcult.tv,
-never to Patreon or the support page: the statement rules out commercial gain.
+never to Patreon or the support page: the statement rules out commercial gain. The
+Internet Archive donation link is fine, because none of that money goes to SUBCULT.

@@ -2295,3 +2295,15 @@ dd {
   padding-left: 1rem;
   border-left: 2px solid var(--color-rule);
 }
+.site-notice .button.primary {
+  display: inline-block;
+  background: var(--color-marker);
+  border-color: var(--color-marker);
+  color: var(--color-on-marker);
+  font-weight: 600;
+  text-decoration: none;
+}
+.site-notice .button.primary:hover {
+  background: var(--color-marker-deep);
+  border-color: var(--color-marker-deep);
+}

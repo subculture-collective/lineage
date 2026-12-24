@@ -131,3 +131,10 @@ export const shelfCopy = {
     `No recordings on this page match “${filter}”.`,
   clearFilter: "Clear filter",
 } as const;
+
+export const donateCopy = {
+  title: "Support the Internet Archive",
+  body: "The recordings here stream from the Internet Archive, a nonprofit library that relies on donations. If you enjoy listening, please consider giving to the Internet Archive. Your money goes straight there, and SUBCULT gets none of it.",
+  action: "Donate to the Internet Archive",
+  url: "https://archive.org/donate/",
+} as const;
