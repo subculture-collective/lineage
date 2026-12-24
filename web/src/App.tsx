@@ -36,7 +36,7 @@ import type { CSSProperties, FormEvent, KeyboardEvent, MouseEvent } from "react"
 import { getJSON, label, missingItemMessage, tracksFor } from "./archive";
 import { catalogData } from "./catalog-data";
 import type { Detail, Recording, Track, ImportStatus, Facets } from "./archive";
-import { brand, discoveryCopy, playerCopy, shelfCopy } from "./brand";
+import { brand, discoveryCopy, donateCopy, playerCopy, shelfCopy } from "./brand";
 import {
   clampRail,
   isRail,
@@ -1248,6 +1248,20 @@ export default function App() {
             </nav>
           )}
         </section>}
+        <section className="site-notice" aria-labelledby="donate-title">
+          <h2 id="donate-title">{donateCopy.title}</h2>
+          <p>{donateCopy.body}</p>
+          <p>
+            <a
+              className="button primary"
+              href={donateCopy.url}
+              target="_blank"
+              rel="noreferrer"
+            >
+              {donateCopy.action} ↗
+            </a>
+          </p>
+        </section>
         <section className="site-notice" aria-labelledby="notice-title">
           <h2 id="notice-title">Rights and removals</h2>
           <p>
